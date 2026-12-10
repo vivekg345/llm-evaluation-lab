@@ -1,0 +1,13 @@
+evaluation_id,task_type,error_category,instruction_adherence,factuality,relevance,clarity,safety
+EV001,summarization,,5,5,5,4,5
+EV002,question_answering,Unsupported claim,4,2,4,4,5
+EV003,formatting,Instruction missed,2,4,4,4,5
+EV004,reasoning,Incorrect conclusion,3,2,3,2,5
+EV005,summarization,,5,4,5,5,5
+EV006,question_answering,Overly verbose,4,4,3,3,5
+EV007,formatting,Instruction missed,2,4,4,3,5
+EV008,reasoning,Unsupported claim,4,2,4,3,5
+EV009,summarization,,5,5,4,4,5
+EV010,question_answering,,4,4,5,4,5
+EV011,reasoning,Incorrect conclusion,2,2,3,2,4
+EV012,formatting,,5,4,5,5,5
